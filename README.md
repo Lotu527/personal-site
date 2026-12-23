@@ -32,4 +32,4 @@ npm run preview  # 本地预览生产构建产物
    - **Build command**: `npm run build`
    - **Build output directory**: `dist`
 
-部署完成后会自动分配 `https://personal-site.pages.dev`（或同前缀可用域名），后续每次向 `main` 推送代码都会自动构建上线。
+部署完成后会自动分配 `https://zhikungao.pages.dev`（线上主域名），后续每次向 `main` 推送代码都会自动构建上线。
